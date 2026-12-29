@@ -25,12 +25,11 @@ NHN Cloud 기반의 고가용성 인프라와 DevOps·MLOps 파이프라인을 �
 
 | 이름 | 담당 분야 | GitHub |
 | :---: | :--- | :---: |
-| 구민석 | AI · Cloud Infrastructure | [GitHub](https://github.com/USERNAME) |
+| 구민석 | AI · Cloud Infrastructure | [GitHub](https://github.com/kminseok1) |
 | 팀원 2 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
 | 팀원 3 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
 | 팀원 4 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
 | 팀원 5 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
-| 팀원 6 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
 
 ## Tech Stack
 
