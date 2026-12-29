@@ -3,13 +3,13 @@
 
 # AIM
 
-### AI Manufacturing Platform
+### AI-driven Maintenance
 
-**멀티모달 기반 공구 상태 진단 및 제조 공정 지능화 플랫폼**
+**멀티모달 기반 공구 상태 진단 및 제조 공정 지능화 플랫폼 개발**
 
 </div>
 
-## 📌 Project Overview
+## Project Overview
 
 AIM은 이미지 및 센서 데이터를 활용하여 CNC 공구의 마모량과 마모 유형을 진단하는 AI 기반 제조 공정 지능화 플랫폼입니다.
 
@@ -21,7 +21,7 @@ NHN Cloud 기반의 고가용성 인프라와 DevOps·MLOps 파이프라인을 �
 - AI 모델 생명주기 관리 및 자동 롤백
 - 실시간 모니터링 및 장애 자동 복구
 
-## 👥 Team Members
+## Team Members
 
 | 이름 | 담당 분야 | GitHub |
 | :---: | :--- | :---: |
@@ -32,7 +32,7 @@ NHN Cloud 기반의 고가용성 인프라와 DevOps·MLOps 파이프라인을 �
 | 팀원 5 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
 | 팀원 6 | 담당 분야 | [GitHub](https://github.com/USERNAME) |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Cloud & Infrastructure
 
@@ -51,7 +51,6 @@ NHN Cloud 기반의 고가용성 인프라와 DevOps·MLOps 파이프라인을 �
 ![Gitea](https://img.shields.io/badge/Gitea-609926?style=flat-square&logo=gitea&logoColor=white)
 ![Zot](https://img.shields.io/badge/Zot-2496ED?style=flat-square)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white)
 
 ### AI & MLOps
 
@@ -65,7 +64,6 @@ NHN Cloud 기반의 고가용성 인프라와 DevOps·MLOps 파이프라인을 �
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Alertmanager](https://img.shields.io/badge/Alertmanager-E6522C?style=flat-square)
-![Hubble](https://img.shields.io/badge/Hubble-F8C517?style=flat-square)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 
 ### Application & Database
